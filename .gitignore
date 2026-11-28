@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+data/
+models/
+prediction/
+*.npz
+*.pt
+*.pth
+*.tar*
+*.zip
+.cache/

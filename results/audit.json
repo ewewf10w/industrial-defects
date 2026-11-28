@@ -1,0 +1,84 @@
+{
+  "passed": true,
+  "images": 5354,
+  "categories": 15,
+  "experiments": 45,
+  "cross_split_duplicate_hashes": [],
+  "splits": {
+    "bottle": {
+      "fit": 167,
+      "calibration": 42,
+      "test": 83
+    },
+    "cable": {
+      "fit": 179,
+      "calibration": 45,
+      "test": 150
+    },
+    "capsule": {
+      "fit": 175,
+      "calibration": 44,
+      "test": 132
+    },
+    "carpet": {
+      "fit": 224,
+      "calibration": 56,
+      "test": 117
+    },
+    "grid": {
+      "fit": 211,
+      "calibration": 53,
+      "test": 78
+    },
+    "hazelnut": {
+      "fit": 312,
+      "calibration": 79,
+      "test": 110
+    },
+    "leather": {
+      "fit": 196,
+      "calibration": 49,
+      "test": 124
+    },
+    "metal_nut": {
+      "fit": 176,
+      "calibration": 44,
+      "test": 115
+    },
+    "pill": {
+      "fit": 213,
+      "calibration": 54,
+      "test": 167
+    },
+    "screw": {
+      "fit": 256,
+      "calibration": 64,
+      "test": 160
+    },
+    "tile": {
+      "fit": 184,
+      "calibration": 46,
+      "test": 117
+    },
+    "toothbrush": {
+      "fit": 48,
+      "calibration": 12,
+      "test": 42
+    },
+    "transistor": {
+      "fit": 170,
+      "calibration": 43,
+      "test": 100
+    },
+    "wood": {
+      "fit": 197,
+      "calibration": 50,
+      "test": 79
+    },
+    "zipper": {
+      "fit": 192,
+      "calibration": 48,
+      "test": 151
+    }
+  }
+}

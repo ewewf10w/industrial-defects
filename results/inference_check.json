@@ -1,0 +1,14 @@
+{
+  "category": "bottle",
+  "score": 27.296142578125,
+  "threshold": 13.510429382324219,
+  "defective": true,
+  "seconds_preprocess_features_scoring": 0.053747145999977874,
+  "map_size": [
+    224,
+    224
+  ],
+  "image": "bottle/test/broken_large/000.png",
+  "matches_saved_evaluation_score": true,
+  "absolute_score_difference": 0.0
+}

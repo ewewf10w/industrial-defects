@@ -1,0 +1,9 @@
+{
+  "tn": 417,
+  "fp": 50,
+  "fn": 437,
+  "tp": 821,
+  "fit_images": 2900,
+  "calibration_images": 729,
+  "test_images": 1725
+}

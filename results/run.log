@@ -1,0 +1,96 @@
+Verifying dataset and split manifest...
+bottle: extracting 292 images
+padim_d30/bottle: image AUROC=0.9929, pixel AUROC=0.9778, F1=0.9841
+padim_d100/bottle: image AUROC=0.9968, pixel AUROC=0.9826, F1=0.9844
+padim_d100_half_train/bottle: image AUROC=0.9984, pixel AUROC=0.9824, F1=0.9844
+cable: extracting 374 images
+padim_d30/cable: image AUROC=0.7790, pixel AUROC=0.9217, F1=0.4567
+padim_d100/cable: image AUROC=0.8360, pixel AUROC=0.9644, F1=0.5238
+padim_d100_half_train/cable: image AUROC=0.8152, pixel AUROC=0.9621, F1=0.5797
+capsule: extracting 351 images
+padim_d30/capsule: image AUROC=0.8273, pixel AUROC=0.9727, F1=0.6211
+padim_d100/capsule: image AUROC=0.8476, pixel AUROC=0.9834, F1=0.6864
+padim_d100_half_train/capsule: image AUROC=0.8113, pixel AUROC=0.9829, F1=0.5860
+carpet: extracting 397 images
+padim_d30/carpet: image AUROC=0.9366, pixel AUROC=0.9815, F1=0.8902
+padim_d100/carpet: image AUROC=0.9843, pixel AUROC=0.9879, F1=0.9659
+padim_d100_half_train/carpet: image AUROC=0.9783, pixel AUROC=0.9876, F1=0.9605
+grid: extracting 342 images
+padim_d30/grid: image AUROC=0.7201, pixel AUROC=0.7673, F1=0.2188
+padim_d100/grid: image AUROC=0.9148, pixel AUROC=0.9209, F1=0.8247
+padim_d100_half_train/grid: image AUROC=0.8730, pixel AUROC=0.9039, F1=0.7391
+hazelnut: extracting 501 images
+padim_d30/hazelnut: image AUROC=0.8339, pixel AUROC=0.9726, F1=0.7820
+padim_d100/hazelnut: image AUROC=0.8500, pixel AUROC=0.9820, F1=0.8321
+padim_d100_half_train/hazelnut: image AUROC=0.8757, pixel AUROC=0.9815, F1=0.8613
+leather: extracting 369 images
+padim_d30/leather: image AUROC=0.9918, pixel AUROC=0.9884, F1=0.9485
+padim_d100/leather: image AUROC=1.0000, pixel AUROC=0.9914, F1=0.9436
+padim_d100_half_train/leather: image AUROC=1.0000, pixel AUROC=0.9914, F1=0.9583
+metal_nut: extracting 335 images
+padim_d30/metal_nut: image AUROC=0.9076, pixel AUROC=0.9368, F1=0.8589
+padim_d100/metal_nut: image AUROC=0.9692, pixel AUROC=0.9673, F1=0.9626
+padim_d100_half_train/metal_nut: image AUROC=0.9736, pixel AUROC=0.9664, F1=0.9560
+pill: extracting 434 images
+padim_d30/pill: image AUROC=0.6980, pixel AUROC=0.9269, F1=0.3012
+padim_d100/pill: image AUROC=0.8011, pixel AUROC=0.9537, F1=0.3509
+padim_d100_half_train/pill: image AUROC=0.7665, pixel AUROC=0.9519, F1=0.3678
+screw: extracting 480 images
+padim_d30/screw: image AUROC=0.6401, pixel AUROC=0.9640, F1=0.3243
+padim_d100/screw: image AUROC=0.7225, pixel AUROC=0.9806, F1=0.4878
+padim_d100_half_train/screw: image AUROC=0.5800, pixel AUROC=0.9774, F1=0.3896
+tile: extracting 347 images
+padim_d30/tile: image AUROC=0.9185, pixel AUROC=0.8816, F1=0.8112
+padim_d100/tile: image AUROC=0.9585, pixel AUROC=0.9193, F1=0.8356
+padim_d100_half_train/tile: image AUROC=0.9473, pixel AUROC=0.9137, F1=0.8378
+toothbrush: extracting 102 images
+padim_d30/toothbrush: image AUROC=0.8444, pixel AUROC=0.9813, F1=0.7925
+padim_d100/toothbrush: image AUROC=0.8444, pixel AUROC=0.9867, F1=0.7308
+padim_d100_half_train/toothbrush: image AUROC=0.8472, pixel AUROC=0.9879, F1=0.8070
+transistor: extracting 313 images
+padim_d30/transistor: image AUROC=0.8371, pixel AUROC=0.9625, F1=0.5806
+padim_d100/transistor: image AUROC=0.8875, pixel AUROC=0.9712, F1=0.7273
+padim_d100_half_train/transistor: image AUROC=0.8542, pixel AUROC=0.9669, F1=0.4528
+wood: extracting 326 images
+padim_d30/wood: image AUROC=0.9781, pixel AUROC=0.9121, F1=0.9189
+padim_d100/wood: image AUROC=0.9763, pixel AUROC=0.9353, F1=0.9587
+padim_d100_half_train/wood: image AUROC=0.9754, pixel AUROC=0.9342, F1=0.9587
+zipper: extracting 391 images
+padim_d30/zipper: image AUROC=0.8718, pixel AUROC=0.9717, F1=0.7385
+padim_d100/zipper: image AUROC=0.8942, pixel AUROC=0.9833, F1=0.7320
+padim_d100_half_train/zipper: image AUROC=0.8957, pixel AUROC=0.9824, F1=0.7120
+[
+  {
+    "experiment": "padim_d30",
+    "categories": 15,
+    "image_auroc": 0.8518242556079593,
+    "pixel_auroc": 0.941256269103882,
+    "image_ap": 0.9223995872616711,
+    "pixel_ap": 0.3880247269142885,
+    "image_f1": 0.6818288278007226,
+    "pixel_dice": 0.3633398396875288,
+    "pixel_iou": 0.23152661946444913
+  },
+  {
+    "experiment": "padim_d100",
+    "categories": 15,
+    "image_auroc": 0.8988927013148601,
+    "pixel_auroc": 0.9673313224103837,
+    "image_ap": 0.9479139471897011,
+    "pixel_ap": 0.457690187461769,
+    "image_f1": 0.7697651138934197,
+    "pixel_dice": 0.4266894648933554,
+    "pixel_iou": 0.28430503496329085
+  },
+  {
+    "experiment": "padim_d100_half_train",
+    "categories": 15,
+    "image_auroc": 0.8794713233247587,
+    "pixel_auroc": 0.9648316399876768,
+    "image_ap": 0.9357783307376564,
+    "pixel_ap": 0.44972058436365064,
+    "image_f1": 0.7434118399304341,
+    "pixel_dice": 0.41721819676615246,
+    "pixel_iou": 0.2753987699454543
+  }
+]

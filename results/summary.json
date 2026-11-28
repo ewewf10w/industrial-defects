@@ -1,0 +1,35 @@
+[
+  {
+    "experiment": "padim_d30",
+    "categories": 15,
+    "image_auroc": 0.8518242556079593,
+    "pixel_auroc": 0.941256269103882,
+    "image_ap": 0.9223995872616711,
+    "pixel_ap": 0.3880247269142885,
+    "image_f1": 0.6818288278007226,
+    "pixel_dice": 0.3633398396875288,
+    "pixel_iou": 0.23152661946444913
+  },
+  {
+    "experiment": "padim_d100",
+    "categories": 15,
+    "image_auroc": 0.8988927013148601,
+    "pixel_auroc": 0.9673313224103837,
+    "image_ap": 0.9479139471897011,
+    "pixel_ap": 0.457690187461769,
+    "image_f1": 0.7697651138934197,
+    "pixel_dice": 0.4266894648933554,
+    "pixel_iou": 0.28430503496329085
+  },
+  {
+    "experiment": "padim_d100_half_train",
+    "categories": 15,
+    "image_auroc": 0.8794713233247587,
+    "pixel_auroc": 0.9648316399876768,
+    "image_ap": 0.9357783307376564,
+    "pixel_ap": 0.44972058436365064,
+    "image_f1": 0.7434118399304341,
+    "pixel_dice": 0.41721819676615246,
+    "pixel_iou": 0.2753987699454543
+  }
+]

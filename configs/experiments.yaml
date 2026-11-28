@@ -1,0 +1,14 @@
+seed: 42
+image_size: 224
+batch_size: 16
+calibration_fraction: 0.2
+regularization: 0.01
+sigma: 4.0
+image_quantile: 0.95
+pixel_quantile: 0.995
+final_experiment: padim_d100
+categories: [bottle, cable, capsule, carpet, grid, hazelnut, leather, metal_nut, pill, screw, tile, toothbrush, transistor, wood, zipper]
+experiments:
+  - {name: padim_d30, dimensions: 30, fit_fraction: 1.0}
+  - {name: padim_d100, dimensions: 100, fit_fraction: 1.0}
+  - {name: padim_d100_half_train, dimensions: 100, fit_fraction: 0.5}
